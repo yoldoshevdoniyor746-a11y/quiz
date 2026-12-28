@@ -1,0 +1,62 @@
+from app.keyboards.common import (
+    back_to_menu_kb,
+    btn,
+    cancel_kb,
+    clamp_page,
+    language_kb,
+    list_kb,
+    main_menu_kb,
+    markup,
+    page_count,
+)
+from app.keyboards.profile import (
+    help_kb,
+    profile_edit_kb,
+    profile_kb,
+    profile_lang_kb,
+    settings_kb,
+    settings_lang_kb,
+)
+from app.keyboards.rating import rating_subjects_kb, rating_view_kb
+from app.keyboards.results import history_kb, result_view_kb, results_summary_kb
+from app.keyboards.tests import (
+    active_attempt_kb,
+    analysis_kb,
+    confirm_finish_kb,
+    question_kb,
+    result_kb,
+    subjects_kb,
+    test_detail_kb,
+    tests_list_kb,
+)
+
+__all__ = [
+    "active_attempt_kb",
+    "analysis_kb",
+    "back_to_menu_kb",
+    "btn",
+    "cancel_kb",
+    "clamp_page",
+    "confirm_finish_kb",
+    "help_kb",
+    "history_kb",
+    "language_kb",
+    "list_kb",
+    "main_menu_kb",
+    "markup",
+    "page_count",
+    "profile_edit_kb",
+    "profile_kb",
+    "profile_lang_kb",
+    "question_kb",
+    "rating_subjects_kb",
+    "rating_view_kb",
+    "result_kb",
+    "result_view_kb",
+    "results_summary_kb",
+    "settings_kb",
+    "settings_lang_kb",
+    "subjects_kb",
+    "test_detail_kb",
+    "tests_list_kb",
+]
